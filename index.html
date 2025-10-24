@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alternative Resume Layout — CVVW 2025–2026</title>
+    <meta name="description" content="A second example demonstrating different content with the same CSS Grid layout">
+    <link rel="stylesheet" href="all_together.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="content">
+
+            <header class="box head">
+                <h1>Niklas Gregson</h1>
+                <p class="subtitle">BSc Business Administration — Ghent University</p>
+            </header>
+
+            <aside class="box sidebar" aria-labelledby="personal-info-heading">
+                <div class="personalimage">
+                    <img src="Niklas.jpeg" alt="Headshot of Niklas Gregson">
+                </div>
+
+                <div class="personaldetails" id="personal-info-heading">
+                    <div class="personaldetailitem"><strong>Niklas Gregson</strong></div>
+                    <div class="personaldetailitem"><span class="label">Born:</span> <time datetime="2003-03-22">March 22, 2003</time></div>
+                    <div class="personaldetailitem"><span class="label">Location:</span> Ghent, Belgium</div>
+                    <div class="personaldetailitem"><span class="label">Email:</span> <a href="mailto:niklas.gregson@ugent.be">niklas.gregson@ugent.be</a></div>
+                </div>
+
+                <section class="skills-section" aria-labelledby="skills-heading">
+                    <h3 id="skills-heading">Skills</h3>
+                    <ul class="skills-list">
+                        <li>Strategic Management</li>
+                        <li>Change Management</li>
+                        <li>Corporate Law</li>
+                        <li>Leadership</li>
+                    </ul>
+                </section>
+            </aside>
+
+            <main class="box experience" role="main">
+                <h2>Academic Experience</h2>
+
+                <article class="experienceitem">
+                    <header class="experienceheader">
+                        <span class="experiencedate">2022 — Present</span>
+                        <h3 class="experiencetitle">Bachelor of Science in Business Administration — Ghent University</h3>
+                    </header>
+
+                    <div class="experienceitemcontent">
+                        <p>The Bachelor of Science in Business Administration at Ghent University is a three-year, Dutch-taught academic program that provides a comprehensive and practice-oriented introduction to how businesses operate. It covers marketing, finance, human resources, law, strategy, and information systems, and emphasizes real-world application through case studies, group projects, and entrepreneurship training.</p>
+
+                        <h4>Study focus</h4>
+                        <ul>
+                            <li>Management &amp; Leadership</li>
+                            <li>Marketing &amp; Sales</li>
+                            <li>Finance &amp; Accounting</li>
+                            <li>Business Strategy &amp; Entrepreneurship</li>
+                        </ul>
+                    </div>
+                </article>
+            </main>
+
+            <footer class="box foot">
+                <div class="footer-content">
+                    <p>&copy; 2025 Niklas Gregson</p>
+                    <p><small>Demonstrating reusable CSS layouts with different content</small></p>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+</body>
+
+</html>
